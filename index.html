@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Sample Invitation | The Clark Wedding | Andrew Clark &amp; Daisy Davis</title>
+  <meta name="description" content="Join us for the wedding of Andrew Clark and Daisy Davis – Saturday, September 25, 2027">
+
+  <!-- Open Graph / WhatsApp / Facebook Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Clark Wedding | Andrew Clark &amp; Daisy Davis">
+  <meta property="og:description" content="Join us for the wedding of Andrew Clark and Daisy Davis – Saturday, September 25, 2027">
+  <meta property="og:image" content="envelope-preview.jpg">
+  <meta property="og:image:alt" content="Andrew Clark & Daisy Davis — Wedding Invitation">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Clark Wedding | Andrew Clark &amp; Daisy Davis">
+  <meta name="twitter:description" content="Join us for the wedding of Andrew Clark and Daisy Davis – Saturday, September 25, 2027">
+  <meta name="twitter:image" content="envelope-preview.jpg">
+
+  <!-- Favicon / Royal Icon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Google Fonts used in W1 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Aref+Ruqaa:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Pinyon+Script&family=Playfair+Display:wght@500;600;700&family=Reem+Kufi:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Unified Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Fullscreen Falling Rose Petals & Gold Sparkles Canvas from W1 -->
+  <canvas id="globalPetalsCanvas"></canvas>
+
+  <!-- ====================================================================
+       STAGE 1: THE PRISTINE CLOSED ENVELOPE (ZERO CLUTTER)
+       Spans full height of the page with zero gap above.
+       ==================================================================== -->
+  <section id="opening-stage" class="opening-stage" aria-label="Sealed envelope">
+    <div id="envelope-container" class="envelope-container">
+      <video 
+        id="envelope-video" 
+        class="envelope-video" 
+        playsinline 
+        webkit-playsinline 
+        preload="auto"
+        aria-label="Wedding envelope">
+        <source src="d055341a-57b7-4591-a97c-223fe620f8cd.mp4" type="video/mp4">
+      </video>
+
+      <!-- Interactive Central Wax Seal Hotspot -->
+      <button 
+        id="wax-seal-hotspot" 
+        class="wax-seal-hotspot" 
+        type="button" 
+        aria-label="Tap the seal to open">
+        <span class="seal-glow-ring" aria-hidden="true"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       STAGE 2: W1 COMPLETE INTERIOR
+       The exact formatting, cards, countdown, calendar, and RSVP from W1!
+       ==================================================================== -->
+  <main class="app-container interior-stage" id="interior-stage">
+    <!-- ==========================================================
+         SECTION 1: HERO VIDEO SECTION
+         ========================================================== -->
+    <section class="hero-section" id="heroSection">
+      <div class="hero-video-wrapper">
+        <video
+          id="heroVideo"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          webkit-playsinline
+          preload="auto"
+          aria-label="Wedding hero video">
+          <source src="hero-video.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-overlay-bottom-fade" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-names-container">
+          <h1 class="hero-name" id="heroTopName">Andrew Clark</h1>
+          <span class="hero-separator" id="heroSeparator">&amp;</span>
+          <h1 class="hero-name" id="heroBottomName">Daisy Davis</h1>
+        </div>
+        <div class="hero-date" id="heroDate">09/25/2027</div>
+      </div>
+
+      <a href="#cardSection" class="hero-scroll-cue" aria-label="Scroll to invitation">
+        <span class="hero-scroll-text">Scroll down</span>
+        <svg class="hero-scroll-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 16.5l-6-6 1.4-1.4L12 13.7l4.6-4.6L18 10.5l-6 6z"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- ==========================================================
+         SECTION 2: ROYAL INVITATION CARD (MINIMAL LUXURY GOLD FRAME)
+         ========================================================== -->
+    <section class="card-section" id="cardSection">
+      <div class="royal-invitation-card royal-minimal-gold-card">
+        
+        <!-- Minimal Luxury Gold Corner & Leaf Frame -->
+        <img src="minimal-gold-frame.png" alt="Gold frame" class="minimal-gold-frame-img" aria-hidden="true">
+        <div class="card-inner-hairline" aria-hidden="true"></div>
+
+        <!-- Inner Content -->
+        <div class="card-inner-content">
+          <!-- Royal Crystal Chandelier -->
+          <div class="card-chandelier-wrapper" id="cardChandelierWrapper">
+            <img src="chandelier.png" alt="Royal Chandelier" class="card-chandelier-img">
+          </div>
+
+          <!-- Eyebrow Label -->
+          <div class="card-eyebrow">
+            <span class="card-eyebrow-line"></span>
+            <span class="card-eyebrow-text">Wedding Invitation</span>
+            <span class="card-eyebrow-line"></span>
+          </div>
+
+          <div class="card-arabic-body">
+            <p class="card-together-text">Together with their families</p>
+
+            <!-- Couple Names Showcase (Both in Gold Calligraphy) -->
+            <div class="card-couple-showcase">
+              <div class="card-invitation-lead" id="cardIntroAr">Andrew Clark</div>
+              <div class="card-couple-amp" aria-hidden="true">
+                <span class="amp-line"></span>
+                <span class="amp-symbol">&amp;</span>
+                <span class="amp-line"></span>
+              </div>
+              <div class="card-bride-name" id="cardBrideMentionAr">Daisy Davis</div>
+            </div>
+
+            <p class="card-invitation-sublead">request the honor of your presence<br>to celebrate their marriage</p>
+
+            <!-- Gold Diamond Ornament Divider -->
+            <div class="card-gold-divider" aria-hidden="true">
+              <span class="divider-line"></span>
+              <span class="divider-diamond">✦</span>
+              <span class="divider-line"></span>
+            </div>
+
+            <!-- Structured Date, Venue & Time -->
+            <div class="card-details-block">
+              <div class="card-event-date-ar" id="cardDateAr">Saturday, September 25, 2027</div>
+              <div class="card-venue-ar" id="cardVenueAr">
+                <span class="card-venue-hall-ar">Brooklyn Botanic Garden</span>
+                <span class="card-venue-city">Brooklyn, NY</span>
+              </div>
+              <div class="card-arrival-badge">
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                <span class="card-arrival-time-ar" id="cardArrivalTimeAr">Arrival at 6:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECTION 3: WEDDING COUNTDOWN TIMER (BOTANICAL GOLD FRAME)
+         ========================================================== -->
+    <section class="countdown-section" id="countdownSection">
+      <div class="countdown-minimal-card">
+        
+        <!-- Botanical Luxury Gold Square Frame -->
+        <img src="countdown-gold-frame.png" alt="Gold countdown frame" class="countdown-frame-img" aria-hidden="true">
+
+        <!-- Inner Content (Minimal Royal Luxury) -->
+        <div class="countdown-minimal-inner">
+          <!-- 1. Title in classical Amiri font (like Image 2 / W1) -->
+          <h3 class="countdown-minimal-title" id="countdownTitle">Wedding countdown</h3>
+          <p class="countdown-minimal-sub" id="countdownSubtitle">Until our wedding day</p>
+
+          <!-- 2. Ultra-thin gold line below the title & subtitle -->
+          <div class="countdown-minimal-gold-line" aria-hidden="true"></div>
+
+          <!-- 3. Four numbers in one row with equal distribution (No boxes) -->
+          <div class="countdown-minimal-grid" id="countdownGrid">
+            <!-- Days -->
+            <div class="countdown-minimal-item">
+              <span class="countdown-minimal-num" id="countdownDays">--</span>
+              <span class="countdown-minimal-unit" id="labelDays">Days</span>
+            </div>
+
+            <!-- Ultra-thin soft silver vertical divider -->
+            <span class="countdown-minimal-divider" aria-hidden="true"></span>
+
+            <!-- Hours -->
+            <div class="countdown-minimal-item">
+              <span class="countdown-minimal-num" id="countdownHours">--</span>
+              <span class="countdown-minimal-unit" id="labelHours">Hours</span>
+            </div>
+
+            <!-- Ultra-thin soft silver vertical divider -->
+            <span class="countdown-minimal-divider" aria-hidden="true"></span>
+
+            <!-- Minutes -->
+            <div class="countdown-minimal-item">
+              <span class="countdown-minimal-num" id="countdownMinutes">--</span>
+              <span class="countdown-minimal-unit" id="labelMinutes">Minutes</span>
+            </div>
+
+            <!-- Ultra-thin soft silver vertical divider -->
+            <span class="countdown-minimal-divider" aria-hidden="true"></span>
+
+            <!-- Seconds -->
+            <div class="countdown-minimal-item">
+              <span class="countdown-minimal-num" id="countdownSeconds">--</span>
+              <span class="countdown-minimal-unit" id="labelSeconds">Seconds</span>
+            </div>
+          </div>
+
+          <!-- 4. Quiet, small blessing prayer at the bottom -->
+          <p class="countdown-minimal-blessing" id="countdownBlessing">
+            May God bless us and bring us together in goodness
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECTION 4: SAVE THE DATE / CALENDAR
+         ========================================================== -->
+    <section class="section-wrapper" id="calendarSection">
+      <!-- Section Header: —— SAVE THE DATE —— -->
+      <div class="classical-section-header">
+        <span class="header-line"></span>
+        <span class="header-title">SAVE THE DATE</span>
+        <span class="header-line"></span>
+      </div>
+
+      <!-- Save The Date Luxury Gold Card (Matching User's Reference Image) -->
+      <div class="save-the-date-card" id="saveDateCard">
+        <!-- Botanical Corner Flourish Frame -->
+        <img src="save-the-date-gold-frame.png" alt="Save the date frame" class="save-date-frame-img" aria-hidden="true">
+
+        <!-- Inner Content (Save The Date - 1 January 2027) -->
+        <div class="save-date-inner" dir="ltr">
+          <span class="save-date-tag">SAVE THE DATE</span>
+          <span class="save-date-day">25</span>
+          <span class="save-date-month">September</span>
+          <span class="save-date-year">2027</span>
+        </div>
+      </div>
+
+      <!-- Arabic Sub-Date -->
+      <!-- <div class="calendar-sub-date-ar" id="calendarSubDateAr">الجُمُعَة  ١ / 25 / 2027</div> -->
+
+      <!-- Single "Save the Date" Button with Font Awesome Icon -->
+      <div class="calendar-actions-row">
+        <button id="saveDateBtn" class="btn-gold-sm">
+          <i class="fa-regular fa-calendar-days btn-fa-icon"></i>
+          <span>Add to calendar</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECTION 5: RSVP SECTION
+         ========================================================== -->
+    <section class="section-wrapper" id="rsvpSection">
+      <!-- Section Header: —— RSVP —— -->
+      <div class="rsvp-section-header">
+        <span class="header-line"></span>
+        <span class="header-title">RSVP</span>
+        <span class="header-line"></span>
+      </div>
+
+      <!-- Title & Subtitle -->
+      <h2 class="rsvp-main-title">Kindly reply</h2>
+      <p class="rsvp-description">Please let us know if you can attend and leave a note for the couple</p>
+
+      <!-- The RSVP Form Card -->
+      <div class="rsvp-card">
+        <form id="rsvpForm" novalidate>
+          <!-- 1. Full name -->
+          <div class="rsvp-form-field">
+            <label class="rsvp-form-label" for="guestName">Full name <span class="required-star">*</span></label>
+            <input type="text" id="guestName" class="rsvp-input" placeholder="Enter your name" autocomplete="name">
+            <span class="rsvp-field-error" id="nameError">Please enter your name</span>
+          </div>
+
+          <!-- 2. خيار الحضور (Pill Buttons) -->
+          <div class="rsvp-form-field">
+            <label class="rsvp-form-label">Will you attend? <span class="required-star">*</span></label>
+            <div class="rsvp-attendance-pills" role="radiogroup" aria-label="RSVP">
+              <button type="button" class="rsvp-pill-btn" data-value="yes" id="attendYesBtn">
+                <span class="pill-check-icon">✓</span>
+                <span>Joyfully accept 🤍</span>
+              </button>
+              <button type="button" class="rsvp-pill-btn" data-value="no" id="attendNoBtn">
+                <span class="pill-check-icon">✕</span>
+                <span>Regretfully decline</span>
+              </button>
+            </div>
+            <input type="hidden" id="attendanceChoice" value="">
+            <span class="rsvp-field-error" id="attendanceError">Please choose a reply</span>
+          </div>
+
+          <!-- 3. Guests (Stepper) - يظهر فقط عند اختيار "Joyfully accept" -->
+          <div class="rsvp-form-field" id="guestCountField" style="display: none;">
+            <label class="rsvp-form-label" for="guestCount">Guests (Including you)</label>
+            <div class="rsvp-stepper-box">
+              <button type="button" class="stepper-btn stepper-minus" id="stepperMinusBtn" aria-label="Fewer guests">−</button>
+              <span class="stepper-value" id="stepperValue">1</span>
+              <input type="hidden" id="guestCount" value="1">
+              <button type="button" class="stepper-btn stepper-plus" id="stepperPlusBtn" aria-label="More guests">+</button>
+            </div>
+          </div>
+
+          <!-- 4. Message -->
+          <div class="rsvp-form-field">
+            <label class="rsvp-form-label" for="guestNote">Message (Optional)</label>
+            <textarea id="guestNote" class="rsvp-textarea" placeholder="Share your wishes for the couple"></textarea>
+          </div>
+
+          <!-- 5. زر الإرسال -->
+          <button type="submit" id="rsvpSubmitBtn" class="btn-brass-submit">
+            Send RSVP and message
+          </button>
+
+          <!-- 6. رسالة التأكيد الذهبية الناعمة بعد الإرسال -->
+          <div class="rsvp-success-message" id="rsvpSuccessMessage" style="display: none;">
+            <div class="rsvp-success-icon">✨</div>
+            <p class="rsvp-success-text">RSVP received. Thank you for being part of our celebration 🤍</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         FOOTER & DESIGNER INSTAGRAM BADGE
+         ========================================================== -->
+    <footer class="invitation-footer">
+      <div class="footer-monogram">D &amp; A</div>
+      <div class="footer-family-header" id="footerFamilyHeader">The Clark Wedding</div>
+      <div class="footer-message">May your home always be filled with joy</div>
+      <div class="footer-sub" id="footerCoupleNames">Andrew Clark &amp; Daisy Davis • 2027</div>
+
+      <!-- Instagram Page Credit -->
+      <a href="https://www.instagram.com/glowy.invites/" target="_blank" rel="noopener noreferrer" class="designer-badge" aria-label="Glowy Invites on Instagram">
+        <svg class="instagram-icon" viewBox="0 0 24 24">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+        <span class="designer-text">Design by: <strong>Glowy Invites</strong> (@glowy.invites)</span>
+      </a>
+    </footer>
+
+      <!-- Reopen Envelope Control -->
+      <div class="reopen-envelope-row">
+        <button id="replay-btn" class="btn-reopen-envelope" type="button">
+          <i class="fa-solid fa-envelope-open-text"></i>
+          <span>Replay opening</span>
+        </button>
+      </div>
+
+  </main>
+
+<!-- Floating Auto-Scroll Control Button -->
+  <aside class="autoscroll-control-container">
+    <button id="autoScrollToggleBtn" class="autoscroll-toggle-btn active" aria-label="Auto-scroll controls" title="Pause / Start auto-scroll">
+      <span class="autoscroll-pulse-ring"></span>
+      <span class="autoscroll-icon-box">
+        <!-- Pause icon (visible when active) -->
+        <svg class="autoscroll-svg-icon icon-pause" viewBox="0 0 24 24">
+          <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+        </svg>
+        <!-- Play icon (visible when paused) -->
+        <svg class="autoscroll-svg-icon icon-play" viewBox="0 0 24 24">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+      </span>
+      <span class="autoscroll-label" id="autoScrollLabel">Pause scrolling</span>
+    </button>
+  </aside>
+
+  <!-- Toast Alert Confirmation -->
+  <div id="toastAlert" class="toast-alert">
+    RSVP and message sent successfully
+  </div>
+
+  
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
